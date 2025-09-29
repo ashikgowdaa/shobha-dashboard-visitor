@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-dark: #222121;
+  --color-gold: #e1bd7f;
+}
+
+@layer utilities {
+  .gradient-theme {
+    @apply bg-gradient-to-r from-[#222121] to-[#222121];
+  }
+}
+
+@layer components {
+
+  .theme-text-dark {
+    @apply text-[#222121];
+  }
+
+  .theme-text-gold {
+    @apply text-[#e1bd7af];
+  }
+
+  .theme-bg-dark-100 {
+    @apply bg-[#000];
+  }
+
+  .theme-bg-dark-50 {
+    @apply bg-[#050505];
+  }
+
+  .theme-bg-gold {
+    @apply bg-[#e1bd7f];
+  }
+
+  .theme-bg-light-gold {
+    @apply bg-[#e4cea7];
+  }
+
+  .theme-button {
+    @apply bg-[#e1bd7f] text-[#222121] px-4 py-2 rounded hover:opacity-90 transition-opacity;
+  }
+}
+
+@layer utilities {
+  .gradient-theme {
+    @apply bg-gradient-to-br from-[#222121] via-[#222121] to-[#222121];
+    background-size: 200% 200%;
+    animation: gradientMove 6s ease infinite;
+  }
+}
+
+@layer base {
+  @keyframes gradientMove {
+    0% {
+      background-position: 0% 50%;
+    }
+
+    50% {
+      background-position: 100% 50%;
+    }
+
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+}
