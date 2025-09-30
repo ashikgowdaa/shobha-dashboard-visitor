@@ -23,7 +23,6 @@ export interface candidateForm {
     checkOutTime: string;
     purposeOfVisit: string;
     badgeNumber: string;
-
     visitorAddressOrCompany: string;
     purposeOfVisitOther: string;
 }
